@@ -1,0 +1,3 @@
+peril,EM-DAT events,matched to a hazard event,with damage figure,damage matched ($bn),damage not matched ($bn)
+earthquake,139.0,112.0,45.0,86.426334,0.002126
+hurricane,448.0,267.0,225.0,137.660574,20.543385
