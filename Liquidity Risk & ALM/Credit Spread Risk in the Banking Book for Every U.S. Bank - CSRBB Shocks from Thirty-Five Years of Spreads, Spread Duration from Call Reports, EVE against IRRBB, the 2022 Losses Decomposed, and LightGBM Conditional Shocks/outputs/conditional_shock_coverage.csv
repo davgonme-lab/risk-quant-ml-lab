@@ -1,0 +1,3 @@
+spread,test months,"coverage, historical (%)","coverage, LightGBM (%)","average shock, historical (bp)","average shock, LightGBM (bp)","worst miss, historical (bp)","worst miss, LightGBM (bp)"
+corporate Baa,251.0,93.22709163346613,92.43027888446214,237.97875466237116,135.74106593622423,239.8662922077923,293.9626056045889
+mortgage,251.0,94.02390438247012,86.05577689243027,83.9114611787527,57.290858274430086,55.552454545454566,93.29223689904543
