@@ -1,0 +1,91 @@
+,assigned,true strategy,p(assigned),predicted,flagged
+BAL-00,Core Fixed Income,Balanced,3.8237786916278145e-06,Balanced,True
+BAL-01,Balanced,Balanced,0.9994758893164076,Balanced,False
+BAL-02,Balanced,Balanced,0.767161695092424,Balanced,False
+BAL-03,Balanced,Balanced,0.9999813489708363,Balanced,False
+BAL-04,Balanced,Balanced,0.9999290922636306,Balanced,False
+BAL-05,Balanced,Balanced,0.15640909774059866,Core Fixed Income,True
+BAL-06,Balanced,Balanced,0.9947286181870431,Balanced,False
+BAL-07,Balanced,Balanced,0.9999791719411467,Balanced,False
+BAL-08,Balanced,Balanced,0.9999518264449031,Balanced,False
+BAL-09,Balanced,Balanced,0.9999858298847079,Balanced,False
+BAL-10,Core Fixed Income,Balanced,1.5668661080413633e-05,Balanced,True
+BAL-11,U.S. Large-Cap Equity,Balanced,1.686415023572115e-05,Balanced,True
+BAL-12,Balanced,Balanced,0.973247358724491,Balanced,False
+BAL-13,Core Fixed Income,Balanced,8.525880486880147e-05,Balanced,True
+BAL-14,Balanced,Balanced,0.04869840631932234,Core Fixed Income,True
+BAL-15,Balanced,Balanced,0.0039013904446483037,Core Fixed Income,True
+BAL-16,Balanced,Balanced,0.9705577561703044,Balanced,False
+BAL-17,Balanced,Balanced,0.9999019350729139,Balanced,False
+BAL-18,Balanced,Balanced,0.9999492251320226,Balanced,False
+BAL-19,Balanced,Balanced,0.9999927309678202,Balanced,False
+BAL-20,Balanced,Balanced,0.9999497039942378,Balanced,False
+BAL-21,Balanced,Balanced,0.9997515980882493,Balanced,False
+BAL-22,Balanced,Balanced,0.8959908172261979,Balanced,False
+BAL-23,Balanced,Balanced,0.9999911662247163,Balanced,False
+BAL-24,Balanced,Balanced,0.9999647380298123,Balanced,False
+BAL-25,Balanced,Balanced,0.99998616474733,Balanced,False
+BAL-26,Balanced,Balanced,0.0010877748514467466,Core Fixed Income,True
+BAL-27,Balanced,Balanced,0.99999447323074,Balanced,False
+BAL-28,Balanced,Balanced,0.9999460874599735,Balanced,False
+BAL-29,Balanced,Balanced,0.9998732599616657,Balanced,False
+EQ-00,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9984911483752121,U.S. Large-Cap Equity,False
+EQ-01,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999588158860541,U.S. Large-Cap Equity,False
+EQ-02,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.999974147525773,U.S. Large-Cap Equity,False
+EQ-03,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.8710643212453443,U.S. Large-Cap Equity,False
+EQ-04,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999936589786124,U.S. Large-Cap Equity,False
+EQ-05,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999931156881674,U.S. Large-Cap Equity,False
+EQ-06,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999942863101928,U.S. Large-Cap Equity,False
+EQ-07,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999743415637319,U.S. Large-Cap Equity,False
+EQ-08,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999937104622942,U.S. Large-Cap Equity,False
+EQ-09,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999223487621769,U.S. Large-Cap Equity,False
+EQ-10,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999579398696766,U.S. Large-Cap Equity,False
+EQ-11,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.999988838911035,U.S. Large-Cap Equity,False
+EQ-12,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999865914963482,U.S. Large-Cap Equity,False
+EQ-13,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9993866886808497,U.S. Large-Cap Equity,False
+EQ-14,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999588158860541,U.S. Large-Cap Equity,False
+EQ-15,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999931276953895,U.S. Large-Cap Equity,False
+EQ-16,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9998728409806631,U.S. Large-Cap Equity,False
+EQ-17,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.999996233746777,U.S. Large-Cap Equity,False
+EQ-18,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.999978707114449,U.S. Large-Cap Equity,False
+EQ-19,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.999995566589698,U.S. Large-Cap Equity,False
+EQ-20,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999292040371005,U.S. Large-Cap Equity,False
+EQ-21,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9997800705470576,U.S. Large-Cap Equity,False
+EQ-22,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999867908076261,U.S. Large-Cap Equity,False
+EQ-23,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999830729206501,U.S. Large-Cap Equity,False
+EQ-24,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999746023026655,U.S. Large-Cap Equity,False
+EQ-25,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999676811807652,U.S. Large-Cap Equity,False
+EQ-26,Balanced,U.S. Large-Cap Equity,7.88217508427645e-06,U.S. Large-Cap Equity,True
+EQ-27,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.0029324365902773193,Balanced,True
+EQ-28,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.9999844806010988,U.S. Large-Cap Equity,False
+EQ-29,U.S. Large-Cap Equity,U.S. Large-Cap Equity,0.999970096910311,U.S. Large-Cap Equity,False
+FI-00,Core Fixed Income,Core Fixed Income,0.9999817164460397,Core Fixed Income,False
+FI-01,Core Fixed Income,Core Fixed Income,0.9999968479484979,Core Fixed Income,False
+FI-02,Core Fixed Income,Core Fixed Income,0.9999960854312154,Core Fixed Income,False
+FI-03,Core Fixed Income,Core Fixed Income,0.9999880936514292,Core Fixed Income,False
+FI-04,Core Fixed Income,Core Fixed Income,0.9999968479484979,Core Fixed Income,False
+FI-05,Core Fixed Income,Core Fixed Income,0.9999862102592653,Core Fixed Income,False
+FI-06,Core Fixed Income,Core Fixed Income,0.999992797968905,Core Fixed Income,False
+FI-07,Core Fixed Income,Core Fixed Income,0.999993608850198,Core Fixed Income,False
+FI-08,Core Fixed Income,Core Fixed Income,0.9999459059299187,Core Fixed Income,False
+FI-09,Core Fixed Income,Core Fixed Income,0.9999350810145129,Core Fixed Income,False
+FI-10,Core Fixed Income,Core Fixed Income,0.9999761367911274,Core Fixed Income,False
+FI-11,Core Fixed Income,Core Fixed Income,0.9383981930343452,Core Fixed Income,False
+FI-12,Core Fixed Income,Core Fixed Income,0.9999944548817858,Core Fixed Income,False
+FI-13,Core Fixed Income,Core Fixed Income,0.9999351622187355,Core Fixed Income,False
+FI-14,Core Fixed Income,Core Fixed Income,0.9999542701277229,Core Fixed Income,False
+FI-15,Core Fixed Income,Core Fixed Income,0.9998579087040846,Core Fixed Income,False
+FI-16,Core Fixed Income,Core Fixed Income,0.999971079208516,Core Fixed Income,False
+FI-17,Core Fixed Income,Core Fixed Income,0.9999817475247915,Core Fixed Income,False
+FI-18,Core Fixed Income,Core Fixed Income,0.999996496757999,Core Fixed Income,False
+FI-19,Core Fixed Income,Core Fixed Income,0.9999949315796135,Core Fixed Income,False
+FI-20,Core Fixed Income,Core Fixed Income,0.9999702064672902,Core Fixed Income,False
+FI-21,Core Fixed Income,Core Fixed Income,0.9999633409236957,Core Fixed Income,False
+FI-22,Core Fixed Income,Core Fixed Income,0.9999907081993197,Core Fixed Income,False
+FI-23,Core Fixed Income,Core Fixed Income,0.9999963304339489,Core Fixed Income,False
+FI-24,U.S. Large-Cap Equity,Core Fixed Income,1.0839500850442745e-05,Core Fixed Income,True
+FI-25,Core Fixed Income,Core Fixed Income,0.9999653456078795,Core Fixed Income,False
+FI-26,Core Fixed Income,Core Fixed Income,0.9999968479484979,Core Fixed Income,False
+FI-27,Core Fixed Income,Core Fixed Income,0.9999884574118861,Core Fixed Income,False
+FI-28,Core Fixed Income,Core Fixed Income,0.999996708246854,Core Fixed Income,False
+FI-29,Core Fixed Income,Core Fixed Income,0.9999920121042436,Core Fixed Income,False
