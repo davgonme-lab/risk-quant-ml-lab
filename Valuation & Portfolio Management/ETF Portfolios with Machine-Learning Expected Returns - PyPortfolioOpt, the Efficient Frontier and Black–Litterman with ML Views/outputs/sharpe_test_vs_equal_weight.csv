@@ -1,0 +1,7 @@
+,z vs equal weight
+minimum volatility,-2.01291939100967
+"MV, historical mean",1.2180876832987373
+"MV, ridge",-1.2201533552816772
+"MV, LightGBM",-1.756052490047878
+"MV, MLP",-2.7000318491527606
+"Black–Litterman, LightGBM views",-1.9745760763850089
