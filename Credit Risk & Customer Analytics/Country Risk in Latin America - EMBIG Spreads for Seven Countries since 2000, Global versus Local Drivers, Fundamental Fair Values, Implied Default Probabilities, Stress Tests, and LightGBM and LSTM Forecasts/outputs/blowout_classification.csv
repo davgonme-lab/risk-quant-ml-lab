@@ -1,0 +1,3 @@
+,AUC,blow-out months,test months
+Logistic regression,0.4605962219598584,96.0,943.0
+LightGBM,0.453586186540732,96.0,943.0
