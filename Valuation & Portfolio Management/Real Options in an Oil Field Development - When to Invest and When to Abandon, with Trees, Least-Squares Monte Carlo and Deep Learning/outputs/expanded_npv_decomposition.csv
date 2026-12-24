@@ -1,0 +1,7 @@
+,$mm
+"static NPV (invest today, no flexibility)",-15.906209406294693
++ abandonment option,5.369639783733135
++ timing option (on top of abandonment),30.500716544262175
+expanded NPV (both options),19.964146921700618
+memo: timing option alone,18.218587680062654
+memo: closed-form static NPV,-15.906209406293783
