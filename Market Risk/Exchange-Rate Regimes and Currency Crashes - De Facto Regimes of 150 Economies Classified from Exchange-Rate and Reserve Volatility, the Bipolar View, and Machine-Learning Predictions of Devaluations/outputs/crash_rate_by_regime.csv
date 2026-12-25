@@ -1,0 +1,6 @@
+regime,country_years,crashes_next_year,crash_rate_pct
+no separate currency,539,2.0,0.3710575139146568
+fixed,868,5.0,0.5760368663594471
+intermediate,967,28.0,2.8955532574974145
+float,1047,21.0,2.005730659025788
+crawling or high-inflation float,462,15.0,3.2467532467532463
