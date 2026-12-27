@@ -1,0 +1,13 @@
+step,quantity,value,as %
+1,Asset correlation R,0.1928,19.3%
+2,Maturity slope b,0.1375,
+2,Maturity adjustment (M = 2.5),1.2598,
+3,Φ⁻¹(PD),-2.3263,
+3,Φ⁻¹(0.999),3.0902,
+3,Stressed PD at 99.9%,0.1403,14.0%
+4,Unexpected loss rate LGD · (PD₉₉.₉ − PD),0.0586,
+4,Capital requirement K,0.0739,7.39%
+5,Risk weight K × 12.5,0.9232,92.3%
+5,RWA (USD),"923,168",
+5,Capital at 8% of RWA (USD),"73,853",
+6,Expected loss (USD),"4,500",
