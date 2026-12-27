@@ -243,6 +243,7 @@ Projects are grouped by theme. Each folder is named after the project. Legend: �
 
 | Project | Key methods |
 |---|---|
+| [A Retrieval-Augmented LLM Analyst for 10-K Filings: Measuring Accuracy, Hallucination and Abstention Against XBRL Ground Truth](AI%2C%20Model%20Risk%20%26%20Validation/A%20Retrieval-Augmented%20LLM%20Analyst%20for%2010-K%20Filings%20-%20Measuring%20Accuracy%2C%20Hallucination%20and%20Abstention%20Against%20XBRL%20Ground%20Truth/) 📊 | BM25 + BGE hybrid retrieval, cross-encoder re-ranking, Qwen2.5 RAG, XBRL-graded accuracy, hallucination and abstention |
 | [AI Risk Reporting: FinBERT Sentiment + LLM Risk Memo](AI%2C%20Model%20Risk%20%26%20Validation/AI%20Risk%20Reporting%20-%20FinBERT%20Sentiment%20%2B%20LLM%20Risk%20Memo/) 📊 | NLP, LLM summarisation |
 | [Model Validation & MLOps Capstone for a PD Model](AI%2C%20Model%20Risk%20%26%20Validation/Model%20Validation%20%26%20MLOps%20Capstone%20for%20a%20PD%20Model/) | MLflow, PSI drift, model card |
 | [News Sentiment for Stocks and Credit: FinBERT vs an Open LLM vs a Finance Word List, and What Headlines Say About Next-Day Returns and Spreads](AI%2C%20Model%20Risk%20%26%20Validation/News%20Sentiment%20for%20Stocks%20and%20Credit%20-%20FinBERT%20vs%20an%20Open%20LLM%20vs%20a%20Finance%20Word%20List%2C%20and%20What%20Headlines%20Say%20About%20Next-Day%20Returns%20and%20Spreads/) 📊 | FinBERT vs Qwen2.5 vs word list on FNSPID/8-K/NYT/Guardian headlines, clustered panel regressions, credit lead–lag |
