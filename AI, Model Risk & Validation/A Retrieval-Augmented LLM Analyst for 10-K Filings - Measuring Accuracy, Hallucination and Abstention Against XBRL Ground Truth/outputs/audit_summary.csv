@@ -1,0 +1,5 @@
+,accuracy (answerable),hallucination (answerable),abstention (answerable),hallucination (unanswerable),unit errors (×1000)
+closed book,0% [0%–0%],0% [0%–0%],100% [100%–100%],0% [0%–0%],0
+RAG: BM25,29% [21%–38%],42% [34%–52%],28% [21%–37%],21% [4%–38%],8
+RAG: hybrid + re-rank,41% [32%–50%],45% [36%–54%],14% [8%–20%],25% [8%–42%],10
+RAG: hybrid + re-rank + guardrail,41% [32%–50%],40% [32%–49%],19% [12%–26%],21% [4%–38%],9

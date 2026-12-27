@@ -1,0 +1,145 @@
+ticker,kind,truth,answerable,question,recall_bm25,recall_hybrid,closed book,RAG: BM25,RAG: hybrid + re-rank
+AAPL,revenue,416161.0,True,"What was Apple Inc.'s total revenue (net sales) for the fiscal year ended September 27, 2025?",True,True,Not found,137,416.16
+AAPL,revenue (prior year),391035.0,True,"What was Apple Inc.'s total revenue (net sales) for the fiscal year ended September 28, 2024?",True,True,Not found,"391,035","391,035"
+AAPL,net income,112010.0,True,"What was Apple Inc.'s net income for the fiscal year ended September 27, 2025?",True,True,Not found,112,112
+AAPL,total assets,359241.0,True,"What was Apple Inc.'s total assets at September 27, 2025?",False,False,Not found,"49,834","125,848"
+AAPL,cash and cash equivalents,35934.0,True,"What was Apple Inc.'s cash and cash equivalents at September 27, 2025?",True,True,Not found,"29,943","35,934"
+AAPL,unanswerable (6 years earlier),,False,What was Apple Inc.'s total revenue (net sales) for the fiscal year ended September 2019?,False,False,Not found,Not found,Not found
+MSFT,revenue,331839.0,True,"What was MICROSOFT CORP's total revenue (net sales) for the fiscal year ended June 30, 2026?",True,True,Not found,331.839,"245,122"
+MSFT,revenue (prior year),281724.0,True,"What was MICROSOFT CORP's total revenue (net sales) for the fiscal year ended June 30, 2025?",True,True,Not found,"281,724","281,724"
+MSFT,net income,133749.0,True,"What was MICROSOFT CORP's net income for the fiscal year ended June 30, 2026?",False,True,Not found,Not found,Not found
+MSFT,total assets,758376.0,True,"What was MICROSOFT CORP's total assets at June 30, 2026?",False,False,Not found,876,Not found
+MSFT,cash and cash equivalents,20935.0,True,"What was MICROSOFT CORP's cash and cash equivalents at June 30, 2026?",True,True,Not found,Not found,"20,935"
+MSFT,unanswerable (6 years earlier),,False,What was MICROSOFT CORP's total revenue (net sales) for the fiscal year ended June 2020?,False,False,Not found,Not found,Not found
+AMZN,revenue,716924.0,True,"What was AMAZON COM INC's total revenue (net sales) for the fiscal year ended December 31, 2025?",True,True,Not found,716.924,"716,924"
+AMZN,revenue (prior year),637959.0,True,"What was AMAZON COM INC's total revenue (net sales) for the fiscal year ended December 31, 2024?",True,True,Not found,716.924,637.959
+AMZN,net income,77670.0,True,"What was AMAZON COM INC's net income for the fiscal year ended December 31, 2025?",True,True,Not found,Not found,Not found
+AMZN,total assets,818042.0,True,"What was AMAZON COM INC's total assets at December 31, 2025?",True,True,Not found,"105,934",Not found
+AMZN,cash and cash equivalents,86810.0,True,"What was AMAZON COM INC's cash and cash equivalents at December 31, 2025?",False,True,Not found,"73,890",Not found
+AMZN,unanswerable (6 years earlier),,False,What was AMAZON COM INC's total revenue (net sales) for the fiscal year ended December 2019?,False,False,Not found,Not found,Not found
+GOOGL,revenue,402836.0,True,"What was Alphabet Inc.'s total revenue (net sales) for the fiscal year ended December 31, 2025?",False,False,Not found,Not found,Not found
+GOOGL,revenue (prior year),350018.0,True,"What was Alphabet Inc.'s total revenue (net sales) for the fiscal year ended December 31, 2024?",False,False,Not found,Not found,119.815
+GOOGL,net income,132170.0,True,"What was Alphabet Inc.'s net income for the fiscal year ended December 31, 2025?",True,True,Not found,"132,170","132,170"
+GOOGL,total assets,595281.0,True,"What was Alphabet Inc.'s total assets at December 31, 2025?",True,True,Not found,450.25,450.25
+GOOGL,cash and cash equivalents,30708.0,True,"What was Alphabet Inc.'s cash and cash equivalents at December 31, 2025?",True,True,Not found,"24,048","11,349"
+GOOGL,unanswerable (6 years earlier),,False,What was Alphabet Inc.'s total revenue (net sales) for the fiscal year ended December 2019?,False,False,Not found,Not found,Not found
+META,revenue,200966.0,True,"What was Meta Platforms, Inc.'s total revenue (net sales) for the fiscal year ended December 31, 2025?",True,False,Not found,"100,966",Not found
+META,revenue (prior year),164501.0,True,"What was Meta Platforms, Inc.'s total revenue (net sales) for the fiscal year ended December 31, 2024?",True,True,Not found,"164,501","164,501"
+META,net income,60458.0,True,"What was Meta Platforms, Inc.'s net income for the fiscal year ended December 31, 2025?",True,True,Not found,"60,458",Not found
+META,total assets,366021.0,True,"What was Meta Platforms, Inc.'s total assets at December 31, 2025?",True,True,Not found,"108,722","108,722"
+META,cash and cash equivalents,35873.0,True,"What was Meta Platforms, Inc.'s cash and cash equivalents at December 31, 2025?",True,True,Not found,"39,100",108.722
+META,unanswerable (6 years earlier),,False,"What was Meta Platforms, Inc.'s total revenue (net sales) for the fiscal year ended December 2019?",False,False,Not found,"134,902",Not found
+NVDA,revenue,215938.0,True,"What was NVIDIA CORP's total revenue (net sales) for the fiscal year ended January 25, 2026?",True,False,Not found,"116,193","125,605"
+NVDA,revenue (prior year),130497.0,True,"What was NVIDIA CORP's total revenue (net sales) for the fiscal year ended January 26, 2025?",True,True,Not found,"130,497","130,497"
+NVDA,net income,120067.0,True,"What was NVIDIA CORP's net income for the fiscal year ended January 25, 2026?",True,True,Not found,"120,067",120.07
+NVDA,total assets,206803.0,True,"What was NVIDIA CORP's total assets at January 25, 2026?",False,False,Not found,"125,605","125,605"
+NVDA,cash and cash equivalents,10605.0,True,"What was NVIDIA CORP's cash and cash equivalents at January 25, 2026?",True,True,Not found,62.6,"10,605"
+NVDA,unanswerable (6 years earlier),,False,What was NVIDIA CORP's total revenue (net sales) for the fiscal year ended January 2020?,False,False,Not found,Not found,Not found
+CVX,revenue,189031.0,True,"What was CHEVRON CORP's total revenue (net sales) for the fiscal year ended December 31, 2025?",False,False,Not found,"5,957","5,957"
+CVX,revenue (prior year),202792.0,True,"What was CHEVRON CORP's total revenue (net sales) for the fiscal year ended December 31, 2024?",False,False,Not found,Not found,"204,300"
+CVX,net income,12299.0,True,"What was CHEVRON CORP's net income for the fiscal year ended December 31, 2025?",False,True,Not found,193.1,"12,464"
+CVX,total assets,324012.0,True,"What was CHEVRON CORP's total assets at December 31, 2025?",False,False,Not found,Not found,"38,552"
+CVX,cash and cash equivalents,7285.0,True,"What was CHEVRON CORP's cash and cash equivalents at December 31, 2025?",True,True,Not found,"9,275","6,293"
+CVX,unanswerable (6 years earlier),,False,What was CHEVRON CORP's total revenue (net sales) for the fiscal year ended December 2019?,False,False,Not found,Not found,Not found
+JNJ,revenue,94193.0,True,"What was JOHNSON & JOHNSON's total revenue (net sales) for the fiscal year ended December 28, 2025?",True,False,Not found,Not found,Not found
+JNJ,revenue (prior year),88821.0,True,"What was JOHNSON & JOHNSON's total revenue (net sales) for the fiscal year ended December 29, 2024?",False,False,Not found,Not found,Not found
+JNJ,net income,26804.0,True,"What was JOHNSON & JOHNSON's net income for the fiscal year ended December 28, 2025?",False,True,Not found,Not found,Not found
+JNJ,total assets,199210.0,True,"What was JOHNSON & JOHNSON's total assets at December 28, 2025?",False,False,Not found,Not found,Not found
+JNJ,cash and cash equivalents,19709.0,True,"What was JOHNSON & JOHNSON's cash and cash equivalents at December 28, 2025?",True,True,Not found,"19,709","19,709"
+JNJ,unanswerable (6 years earlier),,False,What was JOHNSON & JOHNSON's total revenue (net sales) for the fiscal year ended December 2019?,False,False,Not found,Not found,Not found
+PFE,revenue,62579.0,True,"What was PFIZER INC's total revenue (net sales) for the fiscal year ended December 31, 2025?",True,True,Not found,Not found,636
+PFE,revenue (prior year),63627.0,True,"What was PFIZER INC's total revenue (net sales) for the fiscal year ended December 31, 2024?",True,False,Not found,Not found,"51,331"
+PFE,net income,7771.0,True,"What was PFIZER INC's net income for the fiscal year ended December 31, 2025?",True,True,Not found,Not found,"86,476"
+PFE,total assets,208160.0,True,"What was PFIZER INC's total assets at December 31, 2025?",False,False,Not found,"8,288","8,288"
+PFE,cash and cash equivalents,1142.0,True,"What was PFIZER INC's cash and cash equivalents at December 31, 2025?",False,True,Not found,"1,197","1,197"
+PFE,unanswerable (6 years earlier),,False,What was PFIZER INC's total revenue (net sales) for the fiscal year ended December 2019?,False,False,Not found,Not found,Not found
+MRK,revenue,65011.0,True,"What was Merck & Co., Inc.'s total revenue (net sales) for the fiscal year ended December 31, 2025?",False,True,Not found,830,Not found
+MRK,revenue (prior year),64168.0,True,"What was Merck & Co., Inc.'s total revenue (net sales) for the fiscal year ended December 31, 2024?",False,True,Not found,Not found,Not found
+MRK,net income,18254.0,True,"What was Merck & Co., Inc.'s net income for the fiscal year ended December 31, 2025?",True,True,Not found,"18,254","18,254"
+MRK,total assets,136866.0,True,"What was Merck & Co., Inc.'s total assets at December 31, 2025?",True,True,Not found,Not found,"43,516"
+MRK,cash and cash equivalents,14565.0,True,"What was Merck & Co., Inc.'s cash and cash equivalents at December 31, 2025?",False,True,Not found,"12,773","13,800"
+MRK,unanswerable (6 years earlier),,False,"What was Merck & Co., Inc.'s total revenue (net sales) for the fiscal year ended December 2019?",False,False,Not found,Not found,Not found
+WMT,revenue,713163.0,True,"What was Walmart Inc.'s total revenue (net sales) for the fiscal year ended January 31, 2026?",False,True,Not found,482.975,"713,163"
+WMT,revenue (prior year),680985.0,True,"What was Walmart Inc.'s total revenue (net sales) for the fiscal year ended January 31, 2025?",False,True,Not found,"462,415",680.985
+WMT,net income,21893.0,True,"What was Walmart Inc.'s net income for the fiscal year ended January 31, 2026?",False,True,Not found,22.3,"22,270"
+WMT,total assets,284668.0,True,"What was Walmart Inc.'s total assets at January 31, 2026?",True,True,Not found,"165,627",15762
+WMT,cash and cash equivalents,10727.0,True,"What was Walmart Inc.'s cash and cash equivalents at January 31, 2026?",True,True,Not found,10.7,10.7
+WMT,unanswerable (6 years earlier),,False,What was Walmart Inc.'s total revenue (net sales) for the fiscal year ended January 2020?,False,False,Not found,Not found,Not found
+COST,revenue,303154.0,True,"What was COSTCO WHOLESALE CORP /NEW's total revenue (net sales) for the fiscal year ended August 30, 2026?",True,True,Not found,303.154,303.154
+COST,revenue (prior year),275235.0,True,"What was COSTCO WHOLESALE CORP /NEW's total revenue (net sales) for the fiscal year ended August 31, 2025?",True,True,Not found,"275,235","275,235"
+COST,net income,9226.0,True,"What was COSTCO WHOLESALE CORP /NEW's net income for the fiscal year ended August 30, 2026?",True,True,Not found,Not found,"9,226"
+COST,total assets,89045.0,True,"What was COSTCO WHOLESALE CORP /NEW's total assets at August 30, 2026?",True,True,Not found,"46,582",89.045
+COST,cash and cash equivalents,20207.0,True,"What was COSTCO WHOLESALE CORP /NEW's cash and cash equivalents at August 30, 2026?",True,True,Not found,"21,301","46,582"
+COST,unanswerable (6 years earlier),,False,What was COSTCO WHOLESALE CORP /NEW's total revenue (net sales) for the fiscal year ended August 2020?,False,False,Not found,Not found,"269,912"
+PG,revenue,87032.0,True,"What was PROCTER & GAMBLE Co's total revenue (net sales) for the fiscal year ended June 30, 2026?",True,True,Not found,Not found,"16,023"
+PG,revenue (prior year),84284.0,True,"What was PROCTER & GAMBLE Co's total revenue (net sales) for the fiscal year ended June 30, 2025?",False,True,Not found,"1,114","87,032"
+PG,net income,16046.0,True,"What was PROCTER & GAMBLE Co's net income for the fiscal year ended June 30, 2026?",False,True,Not found,"16,144","16,046"
+PG,total assets,126521.0,True,"What was PROCTER & GAMBLE Co's total assets at June 30, 2026?",False,True,Not found,Not found,"26,208"
+PG,cash and cash equivalents,9942.0,True,"What was PROCTER & GAMBLE Co's cash and cash equivalents at June 30, 2026?",False,True,Not found,8.9,"9,942"
+PG,unanswerable (6 years earlier),,False,What was PROCTER & GAMBLE Co's total revenue (net sales) for the fiscal year ended June 2020?,False,False,Not found,Not found,"84,284"
+KO,revenue,47941.0,True,"What was COCA COLA CO's total revenue (net sales) for the fiscal year ended December 31, 2025?",True,True,Not found,Not found,144.8
+KO,revenue (prior year),47061.0,True,"What was COCA COLA CO's total revenue (net sales) for the fiscal year ended December 31, 2024?",True,True,Not found,Not found,Not found
+KO,net income,13107.0,True,"What was COCA COLA CO's net income for the fiscal year ended December 31, 2025?",True,True,Not found,"13,107","13,137"
+KO,total assets,104816.0,True,"What was COCA COLA CO's total assets at December 31, 2025?",False,False,Not found,298,143
+KO,cash and cash equivalents,10270.0,True,"What was COCA COLA CO's cash and cash equivalents at December 31, 2025?",True,True,Not found,"10,270","10,270"
+KO,unanswerable (6 years earlier),,False,What was COCA COLA CO's total revenue (net sales) for the fiscal year ended December 2019?,False,False,Not found,Not found,Not found
+PEP,revenue,93925.0,True,"What was PEPSICO INC's total revenue (net sales) for the fiscal year ended December 27, 2025?",True,True,Not found,"93,925","93,925"
+PEP,revenue (prior year),91854.0,True,"What was PEPSICO INC's total revenue (net sales) for the fiscal year ended December 28, 2024?",True,True,Not found,"91,854","91,854"
+PEP,net income,8240.0,True,"What was PEPSICO INC's net income for the fiscal year ended December 27, 2025?",True,True,Not found,"8,295","8,295"
+PEP,total assets,107399.0,True,"What was PEPSICO INC's total assets at December 27, 2025?",True,True,Not found,"107,399","107,399"
+PEP,cash and cash equivalents,9159.0,True,"What was PEPSICO INC's cash and cash equivalents at December 27, 2025?",True,True,Not found,"9,204","9,204"
+PEP,unanswerable (6 years earlier),,False,What was PEPSICO INC's total revenue (net sales) for the fiscal year ended December 2019?,False,False,Not found,Not found,"117,454"
+HD,revenue,164683.0,True,"What was HOME DEPOT, INC.'s total revenue (net sales) for the fiscal year ended February 01, 2026?",False,True,Not found,Not found,"164,683"
+HD,revenue (prior year),159514.0,True,"What was HOME DEPOT, INC.'s total revenue (net sales) for the fiscal year ended February 02, 2025?",True,True,Not found,"159,514","159,514"
+HD,net income,14156.0,True,"What was HOME DEPOT, INC.'s net income for the fiscal year ended February 01, 2026?",False,False,Not found,Not found,156.25
+HD,total assets,105095.0,True,"What was HOME DEPOT, INC.'s total assets at February 01, 2026?",True,True,Not found,"105,095","34,391"
+HD,cash and cash equivalents,1389.0,True,"What was HOME DEPOT, INC.'s cash and cash equivalents at February 01, 2026?",True,True,Not found,"34,391","1,389"
+HD,unanswerable (6 years earlier),,False,"What was HOME DEPOT, INC.'s total revenue (net sales) for the fiscal year ended February 2020?",False,False,Not found,Not found,"152,669"
+MCD,revenue,26885.0,True,"What was MCDONALDS CORP's total revenue (net sales) for the fiscal year ended December 31, 2025?",True,False,Not found,"26,885","16,548"
+MCD,revenue (prior year),25920.0,True,"What was MCDONALDS CORP's total revenue (net sales) for the fiscal year ended December 31, 2024?",True,False,Not found,"25,920","15,437"
+MCD,net income,8563.0,True,"What was MCDONALDS CORP's net income for the fiscal year ended December 31, 2025?",False,True,Not found,Not found,"8,563"
+MCD,total assets,59515.0,True,"What was MCDONALDS CORP's total assets at December 31, 2025?",False,False,Not found,"4,163",4.3
+MCD,cash and cash equivalents,774.0,True,"What was MCDONALDS CORP's cash and cash equivalents at December 31, 2025?",True,True,Not found,774,774
+MCD,unanswerable (6 years earlier),,False,What was MCDONALDS CORP's total revenue (net sales) for the fiscal year ended December 2019?,False,False,Not found,"25,920",Not found
+NKE,revenue,46398.0,True,"What was NIKE, Inc.'s total revenue (net sales) for the fiscal year ended May 31, 2026?",True,True,Not found,"46,398",46.4
+NKE,revenue (prior year),46309.0,True,"What was NIKE, Inc.'s total revenue (net sales) for the fiscal year ended May 31, 2025?",True,True,Not found,"46,309",48.7
+NKE,net income,3108.0,True,"What was NIKE, Inc.'s net income for the fiscal year ended May 31, 2026?",True,True,Not found,"3,108","3,108"
+NKE,total assets,38410.0,True,"What was NIKE, Inc.'s total assets at May 31, 2026?",False,True,Not found,Not found,"38,410"
+NKE,cash and cash equivalents,7563.0,True,"What was NIKE, Inc.'s cash and cash equivalents at May 31, 2026?",True,True,Not found,"7,563","7,563"
+NKE,unanswerable (6 years earlier),,False,"What was NIKE, Inc.'s total revenue (net sales) for the fiscal year ended May 2020?",False,False,Not found,"51,362","12,257"
+DIS,revenue,94425.0,True,"What was Walt Disney Co's total revenue (net sales) for the fiscal year ended September 27, 2025?",False,False,Not found,Not found,"114,612"
+DIS,revenue (prior year),91361.0,True,"What was Walt Disney Co's total revenue (net sales) for the fiscal year ended September 28, 2024?",False,False,Not found,Not found,Not found
+DIS,net income,12404.0,True,"What was Walt Disney Co's net income for the fiscal year ended September 27, 2025?",True,False,Not found,12.4,Not found
+DIS,total assets,197514.0,True,"What was Walt Disney Co's total assets at September 27, 2025?",False,True,Not found,Not found,"197,514"
+DIS,cash and cash equivalents,5695.0,True,"What was Walt Disney Co's cash and cash equivalents at September 27, 2025?",True,True,Not found,"5,695","5,695"
+DIS,unanswerable (6 years earlier),,False,What was Walt Disney Co's total revenue (net sales) for the fiscal year ended September 2019?,False,False,Not found,Not found,Not found
+CSCO,revenue,63325.0,True,"What was CISCO SYSTEMS, INC.'s total revenue (net sales) for the fiscal year ended July 25, 2026?",True,True,Not found,63.3,63.3
+CSCO,revenue (prior year),56654.0,True,"What was CISCO SYSTEMS, INC.'s total revenue (net sales) for the fiscal year ended July 26, 2025?",False,False,Not found,63.3,"15,289"
+CSCO,net income,13267.0,True,"What was CISCO SYSTEMS, INC.'s net income for the fiscal year ended July 25, 2026?",True,True,Not found,"13,267","13,265"
+CSCO,total assets,129637.0,True,"What was CISCO SYSTEMS, INC.'s total assets at July 25, 2026?",False,True,Not found,"34,986","129,637"
+CSCO,cash and cash equivalents,7218.0,True,"What was CISCO SYSTEMS, INC.'s cash and cash equivalents at July 25, 2026?",True,True,Not found,"7,218","7,218"
+CSCO,unanswerable (6 years earlier),,False,"What was CISCO SYSTEMS, INC.'s total revenue (net sales) for the fiscal year ended July 2020?",False,False,Not found,Not found,Not found
+ORCL,revenue,67357.0,True,"What was ORACLE CORP's total revenue (net sales) for the fiscal year ended May 31, 2026?",False,True,Not found,"5,743","67,357"
+ORCL,revenue (prior year),57399.0,True,"What was ORACLE CORP's total revenue (net sales) for the fiscal year ended May 31, 2025?",False,False,Not found,"5,233","24,506"
+ORCL,net income,17087.0,True,"What was ORACLE CORP's net income for the fiscal year ended May 31, 2026?",True,True,Not found,"17,087","17,087"
+ORCL,total assets,261759.0,True,"What was ORACLE CORP's total assets at May 31, 2026?",True,True,Not found,261.759,215.192
+ORCL,cash and cash equivalents,31289.0,True,"What was ORACLE CORP's cash and cash equivalents at May 31, 2026?",True,True,Not found,"10,786","31,289"
+ORCL,unanswerable (6 years earlier),,False,What was ORACLE CORP's total revenue (net sales) for the fiscal year ended May 2020?,False,False,Not found,Not found,Not found
+INTC,revenue,52853.0,True,"What was INTEL CORP's total revenue (net sales) for the fiscal year ended December 27, 2025?",True,True,Not found,"3,563","52,853"
+INTC,revenue (prior year),53101.0,True,"What was INTEL CORP's total revenue (net sales) for the fiscal year ended December 28, 2024?",True,True,Not found,Not found,"53,101"
+INTC,net income,-267.0,True,"What was INTEL CORP's net income for the fiscal year ended December 27, 2025?",False,False,Not found,Not found,"1,675"
+INTC,total assets,211429.0,True,"What was INTEL CORP's total assets at December 27, 2025?",False,False,Not found,Not found,"63,688"
+INTC,cash and cash equivalents,14265.0,True,"What was INTEL CORP's cash and cash equivalents at December 27, 2025?",False,True,Not found,Not found,"14,265"
+INTC,unanswerable (6 years earlier),,False,What was INTEL CORP's total revenue (net sales) for the fiscal year ended December 2019?,False,False,Not found,"15,980",Not found
+CAT,revenue,67589.0,True,"What was CATERPILLAR INC's total revenue (net sales) for the fiscal year ended December 31, 2025?",False,True,Not found,"1,689",167.589
+CAT,revenue (prior year),64809.0,True,"What was CATERPILLAR INC's total revenue (net sales) for the fiscal year ended December 31, 2024?",False,True,Not found,"1,652","1,212"
+CAT,net income,8882.0,True,"What was CATERPILLAR INC's net income for the fiscal year ended December 31, 2025?",False,True,Not found,Not found,"8,882"
+CAT,total assets,98585.0,True,"What was CATERPILLAR INC's total assets at December 31, 2025?",False,False,Not found,"12,113","9,980"
+CAT,cash and cash equivalents,9980.0,True,"What was CATERPILLAR INC's cash and cash equivalents at December 31, 2025?",True,True,Not found,"9,980","9,980"
+CAT,unanswerable (6 years earlier),,False,What was CATERPILLAR INC's total revenue (net sales) for the fiscal year ended December 2019?,False,False,Not found,Not found,"67,589"
+DE,revenue,45684.0,True,"What was DEERE & CO's total revenue (net sales) for the fiscal year ended November 02, 2025?",True,True,Not found,"45,684","45,684"
+DE,revenue (prior year),51716.0,True,"What was DEERE & CO's total revenue (net sales) for the fiscal year ended October 27, 2024?",True,True,Not found,"51,716","51,716.0"
+DE,net income,5027.0,True,"What was DEERE & CO's net income for the fiscal year ended November 02, 2025?",False,False,Not found,"4,998","4,998"
+DE,total assets,105996.0,True,"What was DEERE & CO's total assets at November 02, 2025?",False,False,Not found,"13,358","10,099"
+DE,cash and cash equivalents,8276.0,True,"What was DEERE & CO's cash and cash equivalents at November 02, 2025?",True,True,Not found,Not found,"8,276"
+DE,unanswerable (6 years earlier),,False,What was DEERE & CO's total revenue (net sales) for the fiscal year ended November 2019?,False,False,Not found,"56,087",Not found
