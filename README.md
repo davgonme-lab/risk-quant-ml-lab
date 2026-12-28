@@ -196,6 +196,7 @@ Projects are grouped by theme. Each folder is named after the project. Legend: ð
 | [LCR & NSFR Engine with Stressed Outflows](Liquidity%20Risk%20%26%20ALM/LCR%20%26%20NSFR%20Engine%20with%20Stressed%20Outflows/) | Basel III rules, simulation |
 | [Market Liquidity Risk: Amihud, Bid-Ask & LVaR](Liquidity%20Risk%20%26%20ALM/Market%20Liquidity%20Risk%20-%20Amihud%2C%20Bid-Ask%20%26%20LVaR/) | Time series, classification |
 | [Non-Maturity Deposit Behaviour Modelling](Liquidity%20Risk%20%26%20ALM/Non-Maturity%20Deposit%20Behaviour%20Modelling/) | GAM, survival decay, LSTM |
+| [SOFR and Fed Funds Futures for a Treasury Desk: the Fed Path Implied by Monthly Contracts, Futures against OIS and the Convexity Adjustment, a Strip Hedge of a Floating-Rate Loan, Margin Calls against an FRA, and LightGBM Liquidity Buffers](Liquidity%20Risk%20%26%20ALM/SOFR%20and%20Fed%20Funds%20Futures%20for%20a%20Treasury%20Desk%20-%20the%20Fed%20Path%20Implied%20by%20Monthly%20Contracts%2C%20Futures%20against%20OIS%20and%20the%20Convexity%20Adjustment%2C%20a%20Strip%20Hedge%20of%20a%20Floating-Rate%20Loan%2C%20Margin%20Calls%20against%20an%20FRA%2C%20and%20LightGBM%20Liquidity%20Buffers/) |  |
 | [Treasury Cash Forecasting with N-HiTS / TFT](Liquidity%20Risk%20%26%20ALM/Treasury%20Cash%20Forecasting%20with%20N-HiTS%20-%20TFT/) ðŸ“Š | neuralforecast vs ARIMA |
 
 ### Yield Curves & Volatility Surfaces
