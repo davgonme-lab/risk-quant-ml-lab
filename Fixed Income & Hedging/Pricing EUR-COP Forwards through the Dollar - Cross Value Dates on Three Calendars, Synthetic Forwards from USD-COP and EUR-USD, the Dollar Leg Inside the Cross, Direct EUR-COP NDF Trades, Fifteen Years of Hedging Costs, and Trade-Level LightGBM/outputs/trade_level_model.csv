@@ -1,0 +1,6 @@
+,0
+trades,971.0
+median gap (bp),4.11829544934319
+mean |gap| (bp),62.981522500096496
+"MAE, training median (bp)",62.99479200278383
+"MAE, LightGBM (bp)",64.04180670292877
