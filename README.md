@@ -283,6 +283,7 @@ Projects are grouped by theme. Each folder is named after the project. Legend: �
 | Project | Key methods |
 |---|---|
 | [Peer-to-Peer Lending: Profit Scoring vs Default Scoring on Matured LendingClub Loans, Out-of-Time Portfolio Selection, and Reject Inference with 27 Million Rejected Applications](Fintech%20%26%20Digital%20Assets/Peer-to-Peer%20Lending%20-%20Profit%20Scoring%20vs%20Default%20Scoring%20on%20Matured%20LendingClub%20Loans%2C%20Out-of-Time%20Portfolio%20Selection%2C%20and%20Reject%20Inference%20with%2027%20Million%20Rejected%20Applications/) 📊 | LendingClub profit vs default scoring, LightGBM / Keras MLP, out-of-time portfolio back-test, reject inference |
+| [Stablecoin Depeg Risk: Early-Warning Models with Gradient Boosting and a GRU, Extreme-Value Tails by Design, and the March 2023 USDC Run Minute by Minute](Fintech%20%26%20Digital%20Assets/Stablecoin%20Depeg%20Risk%20-%20Early-Warning%20Models%20with%20Gradient%20Boosting%20and%20a%20GRU%2C%20Extreme-Value%20Tails%20by%20Design%2C%20and%20the%20March%202023%20USDC%20Run%20Minute%20by%20Minute/) 📊 | Calm-day depeg labels, LightGBM and Keras GRU early warning, PR-AUC and lead times, peaks-over-threshold GPD |
 
 ---
 
