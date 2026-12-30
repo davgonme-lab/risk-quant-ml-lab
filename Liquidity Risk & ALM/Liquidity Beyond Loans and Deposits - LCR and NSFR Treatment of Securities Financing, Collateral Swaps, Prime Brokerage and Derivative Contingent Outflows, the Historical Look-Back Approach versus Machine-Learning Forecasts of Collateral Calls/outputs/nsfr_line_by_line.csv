@@ -1,0 +1,28 @@
+side,item,amount,factor,weighted
+ASF,Regulatory capital,24,1.0,24.0
+ASF,Long-term debt (> 1 year),40,1.0,40.0
+ASF,"Retail deposits, stable",30,0.95,28.5
+ASF,"Retail deposits, less stable",10,0.9,9.0
+ASF,Operational deposits,20,0.5,10.0
+ASF,"Wholesale, non-financial corporates (< 1 year)",25,0.5,12.5
+ASF,"Wholesale, financial institutions (< 6 months)",15,0.0,0.0
+ASF,Repo funding from financials (< 6 months),65,0.0,0.0
+ASF,Prime brokerage client free credits,9,0.0,0.0
+ASF,Other liabilities,12,0.0,0.0
+RSF,Fed reserves,22,0.0,0.0
+RSF,"Treasuries, unencumbered",28,0.05,1.4000000000000001
+RSF,Agency MBS,16,0.15,2.4
+RSF,Level 2B securities,14,0.5,7.0
+RSF,Securities encumbered in repo (< 6 months),65,0.05,3.25
+RSF,"Reverse repo to financials, Level 1 collateral",28,0.1,2.8000000000000003
+RSF,"Reverse repo to financials, other collateral",15,0.15,2.25
+RSF,Prime brokerage margin loans,22,0.15,3.3
+RSF,Loans to financials (< 6 months),10,0.15,1.5
+RSF,Loans to non-financials (< 1 year),8,0.5,4.0
+RSF,Corporate loans (> 1 year),45,0.85,38.25
+RSF,Residential mortgages (> 1 year),25,0.65,16.25
+RSF,Initial margin posted for derivatives,8,0.85,6.8
+RSF,Derivative assets net of liabilities,4,1.0,4.0
+RSF,Gross derivative liabilities add-on,36,0.05,1.8
+RSF,Other assets,10,1.0,10.0
+RSF,Undrawn committed facilities,35,0.05,1.75

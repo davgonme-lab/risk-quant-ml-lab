@@ -1,0 +1,31 @@
+section,item,amount,factor,weighted
+HQLA,Fed reserves (Level 1),22.0,1.0,22.0
+HQLA,"Treasuries, unencumbered (Level 1)",28.0,1.0,28.0
+HQLA,Agency MBS (Level 2A),16.0,0.85,13.6
+HQLA,IG corporate bonds (Level 2B),6.0,0.5,3.0
+HQLA,S&P 500 equities (Level 2B),8.0,0.5,4.0
+outflow,"Retail deposits, stable",30.0,0.05,1.5
+outflow,"Retail deposits, less stable",10.0,0.1,1.0
+outflow,Operational deposits,20.0,0.25,5.0
+outflow,"Wholesale, non-financial corporates",25.0,0.4,10.0
+outflow,"Wholesale, financial institutions",15.0,1.0,15.0
+outflow,"Repo funding, Treasuries (≤30d)",35.0,0.0,0.0
+outflow,"Repo funding, agency MBS (≤30d)",14.0,0.15,2.1
+outflow,"Repo funding, IG corporates (≤30d)",5.0,0.5,2.5
+outflow,"Repo funding, equities (≤30d)",7.0,0.5,3.5
+outflow,"Repo funding, non-HQLA (≤30d)",4.0,1.0,4.0
+outflow,Collateral swap: borrow Treasuries vs lend equities (≤30d),10.0,0.5,5.0
+outflow,Prime brokerage: client free credit balances,9.0,1.0,9.0
+outflow,Derivatives: net contractual outflows,1.5,1.0,1.5
+outflow,Derivatives: market valuation changes (HLBA),2.923769729632255,1.0,2.923769729632255
+outflow,Derivatives: 3-notch downgrade trigger,6.0,1.0,6.0
+outflow,Derivatives: non-Level-1 collateral posted,8.0,0.2,1.6
+outflow,Derivatives: excess collateral callable,2.0,1.0,2.0
+outflow,"Undrawn credit facilities, corporates",30.0,0.1,3.0
+outflow,"Undrawn liquidity facilities, financials",5.0,1.0,5.0
+inflow,"Reverse repo, Treasuries (≤30d)",28.0,0.0,0.0
+inflow,"Reverse repo, agency MBS (≤30d)",9.0,0.15,1.3499999999999999
+inflow,"Reverse repo, equities (≤30d)",6.0,0.5,3.0
+inflow,Prime brokerage: margin loans (non-HQLA),22.0,0.5,11.0
+inflow,Loans to financials maturing ≤30d,10.0,1.0,10.0
+inflow,Loans to non-financials maturing ≤30d,8.0,0.5,4.0
