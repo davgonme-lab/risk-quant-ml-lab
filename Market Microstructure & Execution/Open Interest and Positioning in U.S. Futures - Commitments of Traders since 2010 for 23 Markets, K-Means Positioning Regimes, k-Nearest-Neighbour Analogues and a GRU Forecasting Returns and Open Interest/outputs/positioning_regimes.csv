@@ -1,0 +1,4 @@
+regime,"4w return, train","4w return, test","weeks, train","weeks, test",spec_z,d_spec_4w,oi_growth_4w,ret_4w,ret_12w,vol_12w
+"neutral positioning, flat",-0.00144852005425644,8.378564136748814e-05,4619,3284,-0.69,-0.03,-0.01,-0.01,-0.01,0.13
+"neutral positioning, falling, high volatility",0.00546695304600545,0.00947257362344411,1624,1476,-0.75,-0.04,0.0,-0.08,-0.15,0.32
+"crowded long, rallying",-0.004669649024998421,0.005655551067481062,3371,3405,0.93,0.05,0.02,0.04,0.07,0.22
